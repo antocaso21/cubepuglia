@@ -9,10 +9,10 @@
 <meta content="website" property="og:type"/>
 <meta content="CUBE Network | Centro studi e cooperazione europea dalla Puglia" property="og:title"/>
 <meta content="CUBE Network è un centro studi e network internazionale di cooperazione europea radicato in Puglia. Puglia Policy Lab, Erasmus+, ricerca territoriale e partnership europee." property="og:description"/>
-<meta content="https://antocaso21.github.io/cubepuglia/tavoliere_capitanata_notte.webp" property="og:image"/>
+<meta content="https://www.cubepuglia.eu/tavoliere_capitanata_notte.webp" property="og:image"/>
 <meta content="it_IT" property="og:locale"/>
-<link href="https://antocaso21.github.io/cubepuglia/index.html" hreflang="it" rel="alternate"/>
-<link href="https://antocaso21.github.io/cubepuglia/en.html" hreflang="en" rel="alternate"/>
+<link href="https://www.cubepuglia.eu/index.html" hreflang="it" rel="alternate"/>
+<link href="https://www.cubepuglia.eu/en.html" hreflang="en" rel="alternate"/>
 <link href="favicon.png?v=2" rel="icon" type="image/png"/>
 <link href="favicon.ico?v=2" rel="shortcut icon"/>
 <link href="favicon.png?v=2" rel="apple-touch-icon"/>
@@ -77,6 +77,77 @@ footer{background:#071526;color:#bbcad9;padding:64px 0 28px}.footer-main{display
 .portfolio-card[hidden]{display:none}
 @media(max-width:980px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-header{gap:30px}}
 @media(max-width:650px){.portfolio{padding-top:68px;padding-bottom:68px}.portfolio-header{grid-template-columns:1fr;gap:18px}.portfolio-grid{grid-template-columns:1fr}.portfolio-card{min-height:0}.portfolio-controls{gap:7px}.portfolio-controls button{padding:9px 13px}.portfolio-count{flex:1 0 100%;margin:12px 0 0}}
+
+/* Policy & Public Affairs */
+.policy-section{background:#edf4f9;padding:92px 0;border-top:1px solid #d5e5ee}
+.policy-section .policy-grid,.policy-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.policy-intro{max-width:740px;color:#527087;font-size:17px;line-height:1.75;margin-bottom:32px}
+.policy-kicker{font-size:10px;font-weight:850;letter-spacing:.18em;text-transform:uppercase;color:#287a9f;margin-bottom:16px}
+.policy-card{background:#fff;border:1px solid #d7e5ed;display:flex;flex-direction:column;min-width:0;box-shadow:0 12px 30px #102e4c09;transition:box-shadow .2s,transform .2s}
+.policy-card:hover{box-shadow:0 16px 38px #102e4c16;transform:translateY(-2px)}
+.policy-card .policy-image{height:190px;overflow:hidden;background:#e6eef4}
+.policy-image img{width:100%;height:100%;object-fit:cover}
+.policy-card .policy-body{padding:25px;display:flex;flex-direction:column;flex:1}
+.policy-card .policy-label{font-size:10px;text-transform:uppercase;letter-spacing:.15em;font-weight:850;color:var(--policy-accent,#267b9d);margin:0 0 12px}
+.policy-card h3{margin:0 0 13px;font-size:26px;font-weight:780;line-height:1.19;letter-spacing:-.043em}
+.policy-card .policy-desc{font-size:13px;line-height:1.7;color:#55718a;margin:0 0 23px;flex:1}
+.policy-card .policy-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:7px;border-top:1px solid #dbe8ef;padding-top:15px;margin-top:auto}
+.policy-num{font-size:10px;font-weight:800;letter-spacing:.04em;color:#567487;text-transform:uppercase}
+.policy-link{color:#115a7d;font-weight:800;font-size:13px;white-space:nowrap}.policy-link:hover{text-decoration:underline}
+.policy-draft{background:#f7faf7;border-color:#d6e5df}.policy-draft .policy-body{padding-top:27px}
+.policy-draft .policy-image{background:linear-gradient(135deg,#102f2c,#225c4c);color:#e1f3eb;display:flex;flex-direction:column;padding:23px 25px;justify-content:space-between;position:relative;overflow:hidden}
+.policy-draft .policy-image::after{content:'';position:absolute;right:-60px;bottom:-80px;width:200px;height:200px;border:1px solid #ffffff3b;border-radius:50%;box-shadow:0 0 0 26px #ffffff13,0 0 0 52px #ffffff0f}
+.policy-draft .policy-image strong{font-size:28px;line-height:1.04;letter-spacing:-.04em;max-width:220px;z-index:1}
+.policy-draft .policy-image span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;z-index:1}
+.policy-toplink{display:inline-flex;margin-top:27px;padding:12px 19px;border:1px solid #9db8c8;font-size:13px;color:#165778;font-weight:800;background:white}
+.policy-toplink:hover{background:#e2f1f8}
+.policy-hero{background:#081e36;color:#fff;padding:68px 0 64px}
+.policy-hero a{color:#a7dfef;text-decoration:underline;text-underline-offset:3px}
+.policy-hero .policy-kicker{color:#8ed5ee;margin-top:32px}
+.policy-hero h1{max-width:950px;font-weight:790;letter-spacing:-.052em;font-size:clamp(38px,5vw,71px);line-height:1.08;margin:14px 0 22px}
+.policy-hero .policy-intro{color:#c6dce9;font-size:17px;margin-bottom:23px}
+.policy-byline{display:flex;flex-wrap:wrap;gap:5px 25px;font-size:13px;line-height:1.55;color:#d9e8ef}
+.policy-byline strong{color:#fff}.policy-breadcrumb{font-size:12px}
+.policy-catalog{padding:60px 0 92px;background:#f4f8fc}
+.policy-catalog .policy-grid{margin-top:20px}
+.policy-editorial-note{margin-top:32px;font-size:13px;line-height:1.8;color:#557087;max-width:780px}
+.policy-article-wrap{padding:55px 0 94px;background:#fff}
+.policy-article-layout{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:60px;align-items:start}
+.policy-article{min-width:0;color:#435d70;font-size:16px;line-height:1.8}
+.policy-article h2{color:#0a2b47;font-size:32px;line-height:1.15;letter-spacing:-.04em;margin:40px 0 17px}
+.policy-article p{margin:0 0 15px}
+.policy-article h3{color:#123d56;font-size:19px;line-height:1.35;margin:0 0 6px}
+.policy-article figure{margin:0 0 25px}
+.policy-article figure img{width:100%;max-height:400px;object-fit:cover}
+.policy-article figcaption{font-size:11px;color:#5a7586;line-height:1.4;margin-top:9px}
+.policy-decision{padding:28px;background:#eef5f9;border-left:4px solid #2d98b6}
+.policy-decision p{font-size:17px;font-weight:650;line-height:1.65;color:#173c54;margin:0}
+.policy-decision .policy-kicker{margin:0 0 11px}
+.policy-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:24px 0}
+.policy-metric{background:#f4f8fc;border:1px solid #dce8f0;padding:17px}
+.policy-metric strong{display:block;color:#115577;font-size:32px;font-weight:800;line-height:1;letter-spacing:-.04em;margin:0 0 8px}
+.policy-metric span{font-size:12px;line-height:1.45;display:block}
+.policy-list{display:grid;gap:16px;padding:0;list-style:none;counter-reset:recommendation}
+.policy-list li{position:relative;padding-left:44px;border-bottom:1px solid #e0eaf0;padding-bottom:15px;counter-increment:recommendation}
+.policy-list li::before{content:counter(recommendation,decimal-leading-zero);position:absolute;left:0;top:3px;color:#1b7899;font-size:14px;font-weight:850}
+.policy-list p{margin:0}
+.policy-law{border:1px solid #d6e4ec;background:#f8fafc;padding:22px;margin-top:16px}
+.policy-law p{margin:0 0 18px;font-size:14px}.policy-law p:last-child{margin:0}
+.policy-aside{position:sticky;top:110px;border:1px solid #d4e4ed;padding:24px;background:#f5f9fc}
+.policy-aside h2{font-size:21px;line-height:1.25;color:#0b3352;margin-bottom:20px;letter-spacing:-.025em}
+.policy-download{display:block;padding:14px 0;border-top:1px solid #cfe0eb;color:#0d6288;font-size:14px;font-weight:780}
+.policy-download:hover{text-decoration:underline}.policy-download small{display:block;color:#617d91;font-size:11px;font-weight:500;line-height:1.5;margin-top:4px}
+.policy-aside p{font-size:12px;color:#587488;line-height:1.65;margin:15px 0 0}
+.policy-aside .policy-print{display:block;width:100%;border:1px solid #8eafc2;background:white;color:#0c5578;padding:10px;margin-top:16px;font-weight:750;font-size:12px}
+.policy-source-list{padding-left:20px;font-size:14px;line-height:1.5}
+.policy-source-list li{margin:10px 0}.policy-source-list a{color:#126586;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.policy-more{border-top:1px solid #dce9ee;padding-top:27px;margin-top:35px}
+.policy-more a{font-weight:750;color:#0a6a8b;text-decoration:underline}
+@media(min-width:921px) and (max-width:1190px){.main-nav{gap:12px}.main-nav a{font-size:10px}.head{gap:14px}.lang-switch{padding-left:10px}}
+@media(max-width:980px){.policy-grid,.policy-section .policy-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.policy-article-layout{grid-template-columns:1fr;gap:35px}.policy-aside{position:static}.policy-draft{grid-column:span 2}.policy-draft .policy-image{height:140px}}
+@media(max-width:640px){.policy-section{padding:65px 0}.policy-grid,.policy-section .policy-grid{grid-template-columns:1fr}.policy-draft{grid-column:auto}.policy-hero{padding:43px 0}.policy-hero .policy-kicker{margin-top:23px}.policy-hero h1{font-size:40px}.policy-article-wrap{padding:30px 0 65px}.policy-article h2{font-size:27px}.policy-catalog{padding:42px 0 65px}.policy-card .policy-image{height:185px}.policy-body h3{font-size:25px}.policy-article-layout{gap:26px}.policy-aside{padding:20px}.policy-decision{padding:20px}.policy-metrics{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}.policy-byline{display:block}.policy-byline span{display:block;margin:7px 0}}
+@media print{.site-header,footer,.skip,.policy-breadcrumb,.policy-aside,.policy-print,.policy-more{display:none!important}.policy-hero{padding:0 0 15px;color:#0b253c;background:#fff}.policy-hero h1,.policy-hero .policy-intro,.policy-hero .policy-byline,.policy-hero .policy-byline strong,.policy-hero .policy-kicker{color:#0b253c}.policy-hero h1{font-size:30px}.policy-article-wrap{padding:0}.policy-article-layout{display:block}.policy-article figure img{max-height:200px}.policy-article{font-size:11pt}.policy-article h2{font-size:18pt;break-after:avoid}.policy-list li,.policy-metric{break-inside:avoid}.policy-section,.policy-hero{border:0}.wrap{width:100%}.policy-law{background:#fff}}
+
 </style>
 </head>
 <body>
@@ -84,7 +155,7 @@ footer{background:#071526;color:#bbcad9;padding:64px 0 28px}.footer-main{display
 <header class="site-header"><div class="wrap head">
 <a aria-label="CUBE Network — home" class="brand" href="#top"><img alt="CUBE Network — logo con cubo blu, verde e viola" class="cube" src="cube_network_symbol.png"/><span class="brand-name">CUBE <span style="font-weight:420">Network</span><small>Research &amp; European Cooperation</small></span></a>
 <nav aria-label="Navigazione principale" class="main-nav" id="site-navigation">
-<a href="#about">Chi siamo</a><a href="#research">Ricerca</a><a href="#expertise">Ambiti</a><a href="#network">Il network</a><a href="#experience">Progetti</a><a href="#gallery">Attività</a><a class="nav-action" href="#contact">Collaboriamo <span aria-hidden="true">↗</span></a>
+<a href="#about">Chi siamo</a><a href="#research">Ricerca</a><a href="policy.html">Policy &amp; Public Affairs</a><a href="#expertise">Ambiti</a><a href="#network">Il network</a><a href="#experience">Progetti</a><a href="#gallery">Attività</a><a class="nav-action" href="#contact">Collaboriamo <span aria-hidden="true">↗</span></a>
 </nav>
 <div aria-label="Seleziona la lingua" class="lang-switch" role="group"><a aria-current="page" href="index.html" hreflang="it" lang="it">IT</a><span aria-hidden="true">|</span><a href="en.html" hreflang="en" lang="en">EN</a></div>
 <button aria-controls="site-navigation" aria-expanded="false" aria-label="Apri menu" class="mobile-toggle" type="button"><span></span><span></span><span></span></button>
@@ -114,6 +185,7 @@ footer{background:#071526;color:#bbcad9;padding:64px 0 28px}.footer-main{display
 <div class="download-row"><a aria-label="Scarica PDF Geografia delle opportunità europee" download="CUBE_WP03_Europe_United_Opportunita_UE_Capitanata.pdf" href="CUBE_WP03_Europe_United_Opportunita_UE_Capitanata.pdf">Scarica PDF ↓</a><a aria-label="Scarica Word Geografia delle opportunità europee" download="CUBE_WP03_Europe_United_Opportunita_UE_Capitanata.docx" href="CUBE_WP03_Europe_United_Opportunita_UE_Capitanata.docx">Scarica Word ↓</a></div></article>
 </div><p class="lab-fine">Edizione di lavoro 1.0 del 4 dicembre 2026. Studi documentali predisposti per revisione scientifica esterna; non sottoposti a peer review. Dati e limiti metodologici sono descritti nei singoli documenti. </p>
 </div></section>
+<section class="section policy-section" id="policy" aria-labelledby="policy-title"><div class="wrap"><div class="policy-kicker">CUBE POLICY PAPERS</div><h2 id="policy-title">Policy &amp; Public Affairs</h2><p class="policy-intro">Dalla ricerca europea alle politiche pubbliche italiane. CUBE Network elabora raccomandazioni e proposte normative fondate sulla ricerca applicata, sulla cooperazione internazionale e sulle esperienze maturate nei territori.</p><div class="policy-grid"><article class="policy-card" style="--policy-accent:#176a8d"><div class="policy-image"><img src="memoria-comunita.webp" alt="Taranto e San Paolo di Civitate — fotografie di Antonio Caso, dal manuale Backup di Comunità (pp. 6 e 14)." loading="lazy" decoding="async"/></div><div class="policy-body"><div class="policy-label">Politiche culturali</div><h3>Un programma nazionale per la memoria delle comunità</h3><p class="policy-desc">Dall’esperienza pugliese di Backup di Comunità a una proposta nazionale per la tutela del patrimonio culturale immateriale.</p><div class="policy-bottom"><span class="policy-num">Policy Brief 01/2026</span><a class="policy-link" href="policy-memoria.html" aria-label="Leggi: Un programma nazionale per la salvaguardia della memoria delle comunità">Leggi la proposta ↗</a></div></div></article><article class="policy-card" style="--policy-accent:#7954a0"><div class="policy-image"><img src="essential-handbook.webp" alt="Illustrazione della copertina del manuale ESSENTIAL, pubblicato dal partenariato Erasmus+ nel novembre 2024." loading="lazy" decoding="async"/></div><div class="policy-body"><div class="policy-label">Diritti e sicurezza digitale</div><h3>Contrastare la violenza di genere facilitata dalle tecnologie</h3><p class="policy-desc">Dall’esperienza europea di ESSENTIAL a una proposta per integrare competenze e assistenza digitale nei servizi antiviolenza italiani.</p><div class="policy-bottom"><span class="policy-num">Policy Brief 02/2026</span><a class="policy-link" href="policy-essential.html" aria-label="Leggi: Contrastare la violenza di genere facilitata dalle tecnologie">Leggi la proposta ↗</a></div></div></article><article class="policy-card policy-draft" style="--policy-accent:#276c56"><div class="policy-image"><span>Proposta in elaborazione</span><strong>Filiere industriali e territorio</strong></div><div class="policy-body"><div class="policy-label">Politiche agroindustriali</div><h3>Sviluppare le filiere industriali della canapa in Italia</h3><p class="policy-desc">Una futura proposta sulle filiere industriali, sulle competenze professionali e sulla ricerca applicata, a partire da Really Hempful!.</p><div class="policy-bottom"><span class="policy-num">In elaborazione</span><a class="policy-link" href="policy-canapa.html">Ambito di lavoro ↗</a></div></div></article></div><a class="policy-toplink" href="policy.html">Tutte le pubblicazioni ↗</a></div></section>
 <section aria-labelledby="expertise-title" class="section expertise" id="expertise"><div class="wrap"><div class="overline">OUR EXPERTISE</div><h2 id="expertise-title">Ricerca, cooperazione e impatto territoriale.</h2><div class="pillars"><article class="pillar"><span class="index">01 / RESEARCH</span><h3>Policy research</h3><p>Osservatori, working paper, geografia economica, valutazione delle politiche e analisi di dati pubblici per sostenere decisioni informate.</p></article><article class="pillar"><span class="index">02 / COOPERATION</span><h3>European programmes</h3><p>Sviluppo di consorzi, capacity building e progettazione in Erasmus+, CERV, Creative Europe e altri programmi europei pertinenti.</p></article><article class="pillar"><span class="index">03 / IMPACT</span><h3>Territorial innovation</h3><p>Educazione, sostenibilità, inclusione digitale, memoria pubblica e collaborazione tra enti, università e comunità.</p></article></div></div></section>
 <section aria-labelledby="network-title" class="section founders" id="network"><div class="wrap"><div class="section-header"><div><div class="overline">OUR FOUNDING ORGANISATIONS</div><h2 id="network-title">Tre organizzazioni. Una prospettiva condivisa.</h2></div><p class="lede">Il network valorizza patrimoni di competenze diversi, lasciando a ciascuna realtà autonomia giuridica, organizzativa e progettuale.</p></div>
 <div class="founder-grid"><article class="founder"><div class="founder-logo"><img alt="CULTUM logo" loading="lazy" src="cultum_logo.png"/></div><span class="category">Sostenibilità · ricerca · educazione</span><h3>CULTUM</h3><p>Sviluppo territoriale sostenibile, transizione ecologica, cultura, formazione e partenariati europei.</p><a href="https://www.cultum.org/" rel="noopener noreferrer" target="_blank">Visita il sito ↗</a></article><article class="founder"><div class="founder-logo"><img alt="7HUB logo" loading="lazy" src="7hub_logo.png"/></div><span class="category">Inclusione · competenze · innovazione</span><h3>7HUB</h3><p>Cittadinanza digitale, cybersicurezza, educazione degli adulti, inclusione e innovazione sociale.</p><a href="https://www.7hub.eu/" rel="noopener noreferrer" target="_blank">Visita il sito ↗</a></article><article class="founder"><div class="founder-logo"><img alt="EUROPE UNITED logo" loading="lazy" src="europe_united_logo.png"/></div><span class="category">Memoria · public history · Europa</span><h3>EUROPE UNITED</h3><p>Centro studi per la storia e memoria europea, cittadinanza, ricerca partecipata e dialogo istituzionale.</p><a href="https://www.centrostudieuropeunited.eu/" rel="noopener noreferrer" target="_blank">Visita il sito ↗</a></article></div>
@@ -126,7 +198,7 @@ footer{background:#071526;color:#bbcad9;padding:64px 0 28px}.footer-main{display
 <section aria-labelledby="contact-title" class="section contact" id="contact"><div class="wrap contact-content"><div><div class="overline">WORK WITH US</div><h2 id="contact-title">Costruiamo insieme il prossimo progetto.</h2><p class="lede">Siamo interessati a collaborazioni con università, istituzioni, centri di ricerca, enti del Terzo settore e partner internazionali.</p></div><div class="contact-call"><a class="btn" href="mailto:info@cultum.org?subject=CUBE%20Network%20-%20Proposta%20di%20collaborazione">Scrivici per collaborare ↗</a><p class="contact-small">info@cultum.org<br/>Contatto provvisorio tramite l’organizzazione fondatrice CULTUM</p><p class="contact-small"><strong>Sede legale</strong><br/>San Paolo di Civitate (FG), Italia<br/><strong>Sede operativa</strong><br/>Bari (BA), Italia</p></div></div></section>
 </main>
 <footer><div class="wrap"><div class="footer-main"><div><div class="footer-brand"><img alt="Simbolo del cubo CUBE Network con facce azzurra, verde e viola e dodici stelle europee" src="cube_network_symbol.png"/>CUBE <span>Network</span></div><p>Radici pugliesi. Opportunità europee.</p><p>CUBE Network è in via di costituzione. Le attività presentate dei tre enti fondatori non sono attribuite al nuovo soggetto giuridico.</p><p>Immagine di apertura: interpretazione illustrativa del Tavoliere di Capitanata visto dall’alto di notte; non una fotografia documentaria.</p></div>
-<div class="footer-links"><h3>Esplora</h3><a href="#experience">Progetti</a><a href="#about">Chi siamo</a><a href="#research">Ricerca</a><a href="#network">Le fondatrici</a><a href="#gallery">Attività</a></div>
+<div class="footer-links"><h3>Esplora</h3><a href="#experience">Progetti</a><a href="#about">Chi siamo</a><a href="#research">Ricerca</a><a href="policy.html">Policy &amp; Public Affairs</a><a href="#network">Le fondatrici</a><a href="#gallery">Attività</a></div>
 <div class="footer-links"><h3>Contact</h3><a href="mailto:info@cultum.org">info@cultum.org</a><p style="margin:0"><strong>Sede legale</strong><br/>San Paolo di Civitate (FG), Italia<br/><strong>Sede operativa</strong><br/>Bari (BA), Italia</p><a href="https://www.cultum.org/" rel="noopener noreferrer" target="_blank">CULTUM</a><a href="https://www.7hub.eu/" rel="noopener noreferrer" target="_blank">7HUB</a><a href="https://www.centrostudieuropeunited.eu/" rel="noopener noreferrer" target="_blank">Europe United</a><a href="#top">Torna su ↑</a></div>
 </div><div class="copyright"><span>© 2026 CUBE Network · Tutti i diritti riservati ai rispettivi titolari.</span><span>I rapporti sono disponibili in lingua italiana.</span></div></div></footer>
 <script>
